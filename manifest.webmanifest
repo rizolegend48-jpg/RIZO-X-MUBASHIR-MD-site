@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "RIZO-MD Pairing Portal",
-  "short_name": "RIZO-MD",
+  "name": "RIZO X MUBASHIR MD Pairing Portal",
+  "short_name": "RIZO X MUBASHIR MD",
   "description": "RIZO-MD WhatsApp Bot: server chunein aur pair code se apna WhatsApp connect karein.",
   "start_url": "/?source=pwa",
   "scope": "/",
